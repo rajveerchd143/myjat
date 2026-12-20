@@ -74,7 +74,7 @@ function myjat_render_member_card($application)
     </div>
 
     <!-- =====================================================
-         PVC Card Front
+         PVC Card Front, 🏷️ ABJM No<br> ,👥 Membership Type,  📅 Member Since, District
     ====================================================== -->
 
     <div class="myjat-pvc">
@@ -149,12 +149,12 @@ function myjat_render_member_card($application)
                     <tr>
 
                         <td class="myjat-pvc-cell">
-                            🏷️ ABJM No<br>
+                            🏷️ अ.भ.ज.म. संख्या<br>
                             <strong><?= $membership_no ?></strong>
                         </td>
 
                         <td class="myjat-pvc-cell">
-                            👥 Membership Type<br>
+                            👥 सदस्यता प्रकार<br>
                             <strong><?= $membership_type ?></strong>
                         </td>
 
@@ -164,12 +164,12 @@ function myjat_render_member_card($application)
                     <tr>
 
                         <td class="myjat-pvc-cell">
-                            📍 District<br>
+                            📍 ज़िला <br>
                             <strong><?= $district ?></strong>
                         </td>
 
                         <td class="myjat-pvc-cell">
-                            📅 Member Since<br>
+                            📅 सदस्यता की वैधता<br>
                             <strong><?= $member_since ?></strong>
                         </td>
 

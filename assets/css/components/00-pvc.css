@@ -186,7 +186,8 @@ margin:0 auto;
 .myjat-pvc-sign-line{
 width:95px;
 margin:2px auto 0;
-border-top:1px solid #999;
+color: white
+border-top white;
 }
 
 .myjat-pvc-sign div:nth-child(3){
